@@ -72,16 +72,7 @@ It includes:
 
 ---
 
-## ▶️ How to Run
-1. Download all three files:  
- `index.html`, `style.css`, `script.js`
-2. Place them in the same folder.  
-3. Open **index.html** in any browser (Chrome, Edge, Firefox).  
-4. Test features:
- - Fill contact form → See validation  
- - Add tasks → Mark complete/delete  
- - Add image/video URLs → Display in gallery  
- - Click items → Lightbox view  
+
 
 ---
 
@@ -113,5 +104,6 @@ It includes:
 This project is created for learning and educational purposes.
 
 ---
+
 
 
