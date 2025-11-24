@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Task-2: Intermediate HTML, CSS & JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">ApexPlanet — Frontend Practice</div>
+    <nav class="nav">
+      <a href="#contact">Contact</a>
+      <a href="#todo">To-Do</a>
+      <a href="#gallery">Gallery</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Contact Form (Flex header, grid content) -->
+    <section id="contact" class="card">
+      <h2>Contact Form</h2>
+      <form id="contactForm" novalidate>
+        <div class="form-row">
+          <label for="name">Name <span class="required">*</span></label>
+          <input id="name" name="name" type="text" required>
+          <small class="error" id="nameError"></small>
+        </div>
+
+        <div class="form-row">
+          <label for="email">Email <span class="required">*</span></label>
+          <input id="email" name="email" type="email" required>
+          <small class="error" id="emailError"></small>
+        </div>
+
+        <div class="form-row">
+          <label for="message">Message <span class="required">*</span></label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <small class="error" id="messageError"></small>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn">Send Message</button>
+          <button type="reset" class="btn btn-secondary">Reset</button>
+        </div>
+        <div id="formSuccess" class="success" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <!-- To-Do List -->
+    <section id="todo" class="card">
+      <h2>Dynamic To-Do List</h2>
+      <div class="todo-controls">
+        <input id="todoInput" placeholder="Add a new task..." />
+        <button id="addTodoBtn" class="btn">Add</button>
+      </div>
+      <ul id="todoList" class="todo-list" aria-live="polite"></ul>
+    </section>
+
+    <!-- Image Gallery -->
+    <section id="gallery" class="card">
+      <h2>Image / Media Gallery</h2>
+      <div class="gallery-controls">
+        <input id="imgUrl" placeholder="Enter image or media URL" />
+        <button id="addImgBtn" class="btn">Add</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Preload a sample media item using your uploaded file path -->
+        <!-- dev-supplied local path used as sample media URL -->
+        <div class="gallery-item" data-type="video">
+          <video src="/mnt/data/81243023-a08e-4de7-9c42-eb4f99ae3254.mp4" controls muted></video>
+          <div class="item-actions">
+            <button class="remove-btn">Remove</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal for viewing image/video large -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button id="closeLightbox" class="close-x" aria-label="Close">✕</button>
+    <div id="lightboxContent" class="lightbox-content"></div>
+  </div>
+
+  <footer class="site-footer">
+    <p>Task-2 — Intermediate HTML/CSS/JS • Responsive layout with Flexbox & Grid</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
