@@ -1,5 +1,5 @@
 # Task-2: Intermediate HTML, CSS, and JavaScript  
-*Part of the 9-Day Web Development Learning Program*
+
 
 ---
 
@@ -113,4 +113,5 @@ It includes:
 This project is created for learning and educational purposes.
 
 ---
+
 
